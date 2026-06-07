@@ -10,13 +10,13 @@
 Summary:	Library to support various format value types
 Summary(pl.UTF-8):	Biblioteka obsługująca różne typy formatów wartości
 Name:		libfvalue
-Version:	20260522
+Version:	20260531
 Release:	1
 License:	LGPL v3+
 Group:		Libraries
 #Source0Download: https://github.com/libyal/libfvalue/releases
 Source0:	https://github.com/libyal/libfvalue/releases/download/%{version}/%{name}-experimental-%{version}.tar.gz
-# Source0-md5:	f25ef2e4521f80d08512a2cbf2966ecd
+# Source0-md5:	a4084bc7118195fe808c6f2f1df8babf
 URL:		https://github.com/libyal/libfvalue/
 BuildRequires:	autoconf >= 2.71
 BuildRequires:	automake >= 1.6
