@@ -31,14 +31,14 @@ BuildRequires:	libfwnt-devel >= %{libfwnt_ver}
 BuildRequires:	libuna-devel >= %{libuna_ver}
 BuildRequires:	libtool >= 2:2
 BuildRequires:	pkgconfig
-Requires:	libcdata >= %{libcdata_ver}
-Requires:	libcerror >= %{libcerror_ver}
-Requires:	libcnotify >= %{libcnotify_ver}
-Requires:	libcthreads >= %{libcthreads_ver}
-Requires:	libfdatetime >= %{libfdatetime_ver}
-Requires:	libfguid >= %{libfguid_ver}
-Requires:	libfwnt >= %{libfwnt_ver}
-Requires:	libuna >= %{libuna_ver}
+Requires:	libcdata%{?_isa} >= %{libcdata_ver}
+Requires:	libcerror%{?_isa} >= %{libcerror_ver}
+Requires:	libcnotify%{?_isa} >= %{libcnotify_ver}
+Requires:	libcthreads%{?_isa} >= %{libcthreads_ver}
+Requires:	libfdatetime%{?_isa} >= %{libfdatetime_ver}
+Requires:	libfguid%{?_isa} >= %{libfguid_ver}
+Requires:	libfwnt%{?_isa} >= %{libfwnt_ver}
+Requires:	libuna%{?_isa} >= %{libuna_ver}
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
@@ -51,15 +51,15 @@ libfvalue to biblioteka obsługująca różne typy formatów wartości.
 Summary:	Header files for libfvalue library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki libfvalue
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	libcdata-devel >= %{libcdata_ver}
-Requires:	libcerror-devel >= %{libcerror_ver}
-Requires:	libcnotify-devel >= %{libcnotify_ver}
-Requires:	libcthreads-devel >= %{libcthreads_ver}
-Requires:	libfdatetime-devel >= %{libfdatetime_ver}
-Requires:	libfguid-devel >= %{libfguid_ver}
-Requires:	libfwnt-devel >= %{libfwnt_ver}
-Requires:	libuna-devel >= %{libuna_ver}
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	libcdata-devel%{?_isa} >= %{libcdata_ver}
+Requires:	libcerror-devel%{?_isa} >= %{libcerror_ver}
+Requires:	libcnotify-devel%{?_isa} >= %{libcnotify_ver}
+Requires:	libcthreads-devel%{?_isa} >= %{libcthreads_ver}
+Requires:	libfdatetime-devel%{?_isa} >= %{libfdatetime_ver}
+Requires:	libfguid-devel%{?_isa} >= %{libfguid_ver}
+Requires:	libfwnt-devel%{?_isa} >= %{libfwnt_ver}
+Requires:	libuna-devel%{?_isa} >= %{libuna_ver}
 
 %description devel
 Header files for libfvalue library.
@@ -71,7 +71,7 @@ Pliki nagłówkowe biblioteki libfvalue.
 Summary:	Static libfvalue library
 Summary(pl.UTF-8):	Statyczna biblioteka libfvalue
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
 
 %description static
 Static libfvalue library.
